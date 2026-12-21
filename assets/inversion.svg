@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 150" width="340" height="150">
+  <title>Image to feature maps to approximate reconstruction</title>
+  <defs>
+    <clipPath id="frame"><rect width="80" height="92" rx="9"/></clipPath>
+    <path id="grid" fill="none" stroke="#e8eefb" stroke-opacity=".46" stroke-width=".8"
+      d="M8 0V64M16 0V64M24 0V64M32 0V64M40 0V64M48 0V64M56 0V64M0 8H64M0 16H64M0 24H64M0 32H64M0 40H64M0 48H64M0 56H64"/>
+    <rect id="outline" width="64" height="64" rx="5" stroke="#f8fbff" stroke-width="2" fill="none"/>
+  </defs>
+  <rect width="340" height="150" fill="#e8eefb"/>
+  <g transform="translate(18 29)" clip-path="url(#frame)">
+    <rect width="80" height="92" fill="#afc8ef"/>
+    <circle cx="56" cy="23" r="13" fill="#ffce70"/>
+    <path d="M0 48L24 22L80 83V92H0Z" fill="#6b91c2"/>
+    <path d="M0 86L61 40L80 54V92H0Z" fill="#305184"/>
+    <path d="M0 77Q20 63 40 77T80 77V92H0Z" fill="#153956"/>
+  </g>
+  <path d="M109 69l6 6-6 6M224 69l6 6-6 6" stroke="#243d56" stroke-width="2.4"
+        stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <g transform="translate(149 32)">
+    <rect width="64" height="64" rx="5" fill="#778ac7"/>
+    <path d="M8 0h16v8H8zM40 0h8v8h-8zM56 8h8v16h-8zM56 40h8v8h-8z" fill="#3c5797"/>
+    <path d="M24 0h8v8h-8zM56 32h8v8h-8z" fill="#becdf4"/>
+    <use href="#grid"/><use href="#outline"/>
+  </g>
+  <g transform="translate(138 43)">
+    <rect width="64" height="64" rx="5" fill="#3e9ca9"/>
+    <path d="M8 0h8v8H8zM32 0h16v8H32zM56 16h8v8h-8zM56 48h8v8h-8z" fill="#1e617f"/>
+    <path d="M16 0h8v8h-8zM56 24h8v16h-8z" fill="#85d6cc"/>
+    <use href="#grid"/><use href="#outline"/>
+  </g>
+  <g transform="translate(127 54)">
+    <rect width="64" height="64" rx="5" fill="#233e72"/>
+    <path fill="#365e9d" d="M0 16h8V8h16V0h8v16h8V0h16v8h8v24H40v16H16V32H0zM8 48h8v8H8zM48 48h16v8H48z"/>
+    <path fill="#608ac7" d="M0 24h8v-8h8V8h8v8h8v8h8v8h-8v8h-8v8H8v-8H0zM40 8h16v8h8v8H48v-8h-8zM40 40h8v8h-8z"/>
+    <path fill="#65bec9" d="M0 32h8v-8h8v-8h8v8h8v8h-8v8H0zM24 48h8v-8h8v-8h16v8H40v8h-8v8h-8zM48 8h8v8h-8z"/>
+    <path fill="#ffce70" d="M8 24h8v8H8zM16 16h8v8h-8zM32 40h8v8h-8zM40 32h8v8h-8z"/>
+    <use href="#grid"/><use href="#outline"/>
+  </g>
+  <g transform="translate(242 29)" clip-path="url(#frame)">
+    <rect width="80" height="92" fill="#afc8ef"/>
+    <path d="M45 15h30v15H45z" fill="#ffce70"/>
+    <path d="M0 45h15V30h30v50H0z" fill="#6b91c2"/>
+    <path d="M30 60h15V45h30v15h5v32H30z" fill="#305184"/>
+    <path d="M0 75h45v15h15V75h20v17H0z" fill="#153956"/>
+  </g>
+</svg>

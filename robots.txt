@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://akr-end.github.io/sitemap.xml
